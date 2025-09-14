@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda PWA</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+    <header>
+        <h1>📒 Agenda de Contactos</h1>
+    </header>
+
+    <main>
+        <form id="contact-form">
+            <input type="text" id="name" placeholder="Nombre" required>
+            <input type="tel" id="phone" placeholder="Teléfono" required>
+            <input type="email" id="email" placeholder="Correo" required>
+            <button type="submit">Agregar</button>
+        </form>
+
+        <ul id="contact-list"></ul>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
